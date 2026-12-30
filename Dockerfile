@@ -15,7 +15,7 @@ FROM scratch AS plugin
 COPY --from=plugin-build /build/main.js /build/manifest.json /build/styles.css /
 
 # --- Relay server ------------------------------------------------------------
-FROM python:3.12.13-slim@sha256:229a2c5bfa27522db7815ea81f9bed70af17ccb9de9fc7ad142b1877b5830d36
+FROM python:3.15.3-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 LABEL org.opencontainers.image.title="lanote" \
       org.opencontainers.image.description="LANote zero-knowledge relay server, bundling the matching Obsidian plugin" \
